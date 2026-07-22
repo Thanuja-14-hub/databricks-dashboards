@@ -240,8 +240,7 @@ The pipeline extracts quantitative information for every detected cell and expor
 
 ## Author
 
-**Ravi Varma**
+**Thanuja**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Thanuja-14-hub
 
-LinkedIn: https://linkedin.com/in/yourprofile
